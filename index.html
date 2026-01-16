@@ -1,0 +1,819 @@
+<!-- index.html (versione aggiornata: più colorata/creativa, stessa struttura) -->
+<!doctype html>
+<html lang="it" id="top">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>PamEly's Dream | Asilo nido, Sezione Primavera e Infanzia a Priolo Gargallo</title>
+  <meta
+    name="description"
+    content="PamEly's Dream è un asilo a Priolo Gargallo (SR), attivo da 15 anni. Mensa interna, educatrici qualificate e attività educative per bambini da 6 mesi a 5 anni."
+  />
+  <meta name="theme-color" content="#1F6A67" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="PamEly's Dream | Cresciamo insieme, ogni giorno" />
+  <meta
+    property="og:description"
+    content="Asilo a Priolo Gargallo (SR) con mensa interna, educatrici qualificate e percorsi educativi per bambini 6 mesi–5 anni."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.pamelysdream.it/" />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta property="og:locale" content="it_IT" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Google Fonts: 1 per titoli + 1 per testi -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Local SEO (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Preschool",
+    "name":"PamEly's Dream",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Via Ariosto 8",
+      "addressLocality":"Priolo Gargallo",
+      "addressRegion":"SR",
+      "addressCountry":"IT"
+    },
+    "telephone":"+39 XXX XXX XXXX",
+    "email":"info@pamelysdream.it"
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto principale</a>
+
+  <!-- HEADER / BANNER -->
+  <header class="site-header" data-js="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="PamEly's Dream, torna all'inizio">
+        <img
+          class="brand-logo"
+          src="assets/logo-pamelysdream.svg"
+          width="176"
+          height="44"
+          alt="PamEly's Dream"
+          loading="eager"
+          decoding="async"
+        />
+      </a>
+
+      <nav class="nav" aria-label="Menu principale">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Apri menu"
+          aria-controls="nav-panel"
+          aria-expanded="false"
+          data-js="nav-toggle"
+        >
+          <span class="nav-toggle__icon" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav-panel" id="nav-panel" data-js="nav-panel" data-state="closed">
+          <ul class="nav-list" data-js="nav-list">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#chi-siamo">Chi siamo</a></li>
+            <li><a href="#sezioni">Sezioni</a></li>
+            <li><a href="#mensa">Mensa</a></li>
+            <li><a href="#orari">Orari</a></li>
+            <li><a href="#staff">Lo staff</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contattaci">Contattaci</a></li>
+          </ul>
+
+          <a class="btn btn--primary btn--small nav-cta" href="#contattaci">Prenota una visita</a>
+
+          <p class="nav-meta">
+            Priolo Gargallo (SR) • Via Ariosto 8
+          </p>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="nav-overlay" data-js="nav-overlay" hidden></div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-label="Introduzione PamEly's Dream">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            Asilo nido • Sezione Primavera • Scuola dell’infanzia
+          </p>
+
+          <h1>
+            Un posto sereno dove crescere,<br class="hide-on-mobile" />
+            giocare e scoprire il mondo.
+          </h1>
+
+          <p class="lead">
+            PamEly's Dream accoglie bambini da <strong>6 mesi a 5 anni</strong> a Priolo Gargallo (SR).
+            Da <strong>15 anni</strong> sul territorio, con <strong>mensa interna</strong>, educatrici qualificate
+            e un percorso educativo attento a benessere, sicurezza e sviluppo.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#contattaci">Prenota una visita</a>
+            <a class="btn btn--ghost" href="#sezioni">Scopri le sezioni</a>
+          </div>
+
+          <ul class="hero-badges" aria-label="Punti di forza in breve">
+            <li class="badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span><strong>15 anni</strong> di esperienza</span>
+            </li>
+            <li class="badge">
+              <span class="badge-dot badge-dot--mint" aria-hidden="true"></span>
+              <span><strong>Mensa interna</strong> ogni giorno</span>
+            </li>
+            <li class="badge">
+              <span class="badge-dot badge-dot--lav" aria-hidden="true"></span>
+              <span><strong>Famiglie</strong> sempre aggiornate</span>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="hero-visual" aria-label="Illustrazione">
+          <img
+            src="hero-image.jpg"
+            alt="Illustrazione di bambini che giocano in un ambiente luminoso e sicuro"
+            width="640"
+            height="520"
+            loading="eager"
+            decoding="async"
+          />
+          <figcaption class="sr-only">
+            Illustrazione decorativa: spazio accogliente per il gioco e l’apprendimento.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CHI SIAMO -->
+    <section class="section" id="chi-siamo">
+      <div class="container split">
+        <div class="split-main">
+          <div class="section-kicker">
+            <span class="chip chip--coral">Da 15 anni con voi</span>
+            <span class="chip chip--mint">Priolo Gargallo</span>
+          </div>
+
+          <h2>Chi siamo</h2>
+          <p>
+            PamEly's Dream è un asilo a <strong>Priolo Gargallo (SR)</strong>, in <strong>Via Ariosto 8</strong>.
+            Accompagniamo i bambini con un approccio educativo caldo e professionale,
+            costruito su <strong>routine educative</strong>, cura degli spazi e attenzione alle emozioni.
+          </p>
+          <p>
+            Valorizziamo <strong>autonomia</strong>, <strong>linguaggio</strong>, <strong>socializzazione</strong>
+            e <strong>benessere</strong>, con un dialogo chiaro e continuo con le famiglie.
+            Lavoriamo con attenzione a <strong>inclusione</strong>, <strong>sicurezza</strong> e qualità quotidiana.
+          </p>
+
+          <div class="pill-row" aria-label="Valori principali">
+            <span class="pill">Benessere</span>
+            <span class="pill">Inclusione</span>
+            <span class="pill">Sicurezza</span>
+            <span class="pill">Routine educative</span>
+            <span class="pill">Comunicazione</span>
+          </div>
+        </div>
+
+        <aside class="split-aside">
+          <div class="stat-card" aria-label="Dati principali">
+            <div class="stat">
+              <div class="stat-number">15</div>
+              <div class="stat-label">anni di esperienza</div>
+            </div>
+            <div class="divider" role="presentation"></div>
+            <ul class="checklist" aria-label="Cosa trovi da noi">
+              <li>Mensa interna organizzata</li>
+              <li>Educatrici qualificate</li>
+              <li>Attività guidate e gioco libero</li>
+              <li>Spazi puliti e controllati</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- I NOSTRI SERVIZI / SEZIONI -->
+    <section class="section section--tint" id="sezioni">
+      <div class="container">
+        <div class="section-head">
+          <h2>I nostri servizi</h2>
+          <p class="muted">
+            Un percorso pensato per rispettare i tempi di ciascun bambino, con attività mirate e attenzioni quotidiane.
+          </p>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="card card--spark">
+            <div class="card-icon card-icon--sun" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3c3.6 0 6.5 2.9 6.5 6.5S15.6 16 12 16 5.5 13.1 5.5 9.5 8.4 3 12 3Z" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M7 20.5c1.4-2.6 3.2-4 5-4s3.6 1.4 5 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Asilo nido</h3>
+            <p class="card-meta">6 mesi – 3 anni</p>
+            <p>
+              Accoglienza graduale, routine rassicuranti, prime autonomie e stimoli sensoriali.
+              Attività calibrate su età e bisogni, con attenzione a sonno, pasti e gioco.
+            </p>
+          </article>
+
+          <article class="card card--spark">
+            <div class="card-icon card-icon--mint" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path d="M4 12.5C4 8.4 7.4 5 11.5 5H20v7.5c0 4.1-3.4 7.5-7.5 7.5S4 16.6 4 12.5Z" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M8 10.2h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M8 13.4h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Sezione primavera</h3>
+            <p class="card-meta">3 – 4 anni • Convenzione con il Comune di Priolo Gargallo</p>
+            <p>
+              Ponte tra nido e infanzia: potenziamento del linguaggio, socializzazione e attività creative.
+              Routine educative per favorire serenità e autonomia.
+            </p>
+          </article>
+
+          <article class="card card--spark">
+            <div class="card-icon card-icon--lav" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path d="M6 19V8.2c0-.7.4-1.3 1-1.6l5-2.4 5 2.4c.6.3 1 .9 1 1.6V19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M9 19v-5.2c0-.5.4-.8.8-.8h4.4c.5 0 .8.4.8.8V19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Scuola dell’infanzia</h3>
+            <p class="card-meta">3 – 5 anni</p>
+            <p>
+              Percorsi per creatività, motricità e competenze sociali.
+              Laboratori e giornate a tema per imparare facendo, in un clima accogliente e ordinato.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERCHE' SCEGLIERCI -->
+    <section class="section" id="perche">
+      <div class="container split split--reverse">
+        <div class="split-main">
+          <div class="section-kicker">
+            <span class="chip chip--lav">Educazione che rassicura</span>
+            <span class="chip chip--sun">Crescita quotidiana</span>
+          </div>
+
+          <h2>Perché sceglierci</h2>
+          <p>
+            La qualità, per noi, è fatta di scelte quotidiane: attenzione ai dettagli, ascolto e un ambiente in cui
+            ogni bambino può sentirsi visto e protetto.
+          </p>
+
+          <ul class="benefits" aria-label="Benefici concreti">
+            <li><strong>Esperienza sul territorio:</strong> 15 anni di continuità educativa e relazione con le famiglie.</li>
+            <li><strong>Mensa interna:</strong> organizzazione dei pasti con cura e attenzione alle routine.</li>
+            <li><strong>Educatrici qualificate:</strong> competenze, aggiornamento e osservazione educativa.</li>
+            <li><strong>Sviluppo equilibrato:</strong> autonomia, linguaggio e socializzazione in modo graduale.</li>
+            <li><strong>Inclusione e sicurezza:</strong> regole chiare, ambienti controllati, comunicazione trasparente.</li>
+          </ul>
+
+          <div class="inline-cta">
+            <a class="btn btn--secondary" href="#contattaci">Parliamone insieme</a>
+            <span class="inline-cta__note muted">Visite su appuntamento • Via Ariosto 8</span>
+          </div>
+        </div>
+
+        <div class="split-aside">
+          <div class="media-card media-card--tilt">
+            <img
+              src="mensa.jpg"
+              alt="Immagine della mensa interna (placeholder)"
+              width="720"
+              height="520"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="media-card__overlay">
+              <p class="media-card__title">Mensa interna</p>
+              <p class="media-card__text">Una routine importante, gestita con cura.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENSA -->
+    <section class="section section--tint" id="mensa">
+      <div class="container">
+        <div class="section-head">
+          <h2>Mensa</h2>
+          <p class="muted">
+            La mensa è un momento educativo: tempi, autonomia e convivialità sono parte del percorso.
+          </p>
+        </div>
+
+        <div class="cards cards--2">
+          <article class="card card--soft card--stripe">
+            <h3>Routine e serenità</h3>
+            <p>
+              Il pranzo è organizzato per favorire calma e continuità: i bambini imparano piccoli gesti,
+              come aspettare il proprio turno, chiedere, provare nuovi sapori con gradualità.
+            </p>
+            <ul class="checklist">
+              <li>Ritmi chiari e rassicuranti</li>
+              <li>Supporto all’autonomia durante i pasti</li>
+              <li>Dialogo con le famiglie per esigenze specifiche</li>
+            </ul>
+          </article>
+
+          <article class="card card--soft card--stripe">
+            <h3>Attenzione quotidiana</h3>
+            <p>
+              Gestiamo la mensa con attenzione a organizzazione e pulizia, per offrire un ambiente ordinato e sicuro.
+              (Menu e dettagli possono essere condivisi durante la visita.)
+            </p>
+            <div class="note">
+              <span class="note-dot" aria-hidden="true"></span>
+              <p class="muted">
+                Vuoi maggiori informazioni su pasti e routine? Scrivici nella sezione contatti.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORARI -->
+    <section class="section" id="orari">
+      <div class="container split">
+        <div class="split-main">
+          <div class="section-kicker">
+            <span class="chip chip--mint">Organizzazione chiara</span>
+            <span class="chip chip--coral">Inserimento graduale</span>
+          </div>
+
+          <h2>Orari</h2>
+          <p>
+            Gli orari possono essere personalizzati in base alle esigenze della famiglia.
+            Di seguito un esempio (placeholder) per la HOME.
+          </p>
+
+          <div class="table-card" role="region" aria-label="Tabella orari">
+            <table class="hours">
+              <thead>
+                <tr>
+                  <th scope="col">Giorno</th>
+                  <th scope="col">Orario</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Lunedì – Venerdì</th>
+                  <td>07:30 – 16:30</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sabato</th>
+                  <td>Chiuso (placeholder)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Domenica</th>
+                  <td>Chiuso</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="muted">
+            Per conferme, disponibilità e visite: contattaci e ti richiamiamo.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#contattaci">Prenota una visita</a>
+            <a class="btn btn--ghost" href="#sezioni">Vedi le sezioni</a>
+          </div>
+        </div>
+
+        <aside class="split-aside">
+          <div class="info-card">
+            <h3>Come funziona l’inserimento</h3>
+            <p class="muted">
+              Inserimento graduale, con tempi rispettosi e aggiornamenti alle famiglie.
+              Durante la visita spieghiamo routine, attività e organizzazione della giornata.
+            </p>
+            <ul class="checklist">
+              <li>Accoglienza e ambientamento</li>
+              <li>Routine educative</li>
+              <li>Comunicazione quotidiana con i genitori</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- LO STAFF -->
+    <section class="section section--tint" id="staff">
+      <div class="container split split--reverse">
+        <div class="split-main">
+          <div class="section-kicker">
+            <span class="chip chip--lav">Educatrici qualificate</span>
+            <span class="chip chip--sun">Ascolto e cura</span>
+          </div>
+
+          <h2>Lo staff</h2>
+          <p>
+            Le educatrici di PamEly's Dream accompagnano i bambini con competenza e attenzione.
+            Lavoriamo su osservazione educativa, routine, gioco e relazioni, per sostenere la crescita in modo naturale.
+          </p>
+
+          <div class="cards cards--2">
+            <article class="card card--spark">
+              <h3>Educatrici qualificate</h3>
+              <p class="muted">
+                Presenza stabile, attenzione ai dettagli e linguaggio educativo semplice e coerente.
+              </p>
+            </article>
+
+            <article class="card card--spark">
+              <h3>Collaborazione con le famiglie</h3>
+              <p class="muted">
+                Condivisione dei progressi e ascolto: un percorso educativo si costruisce insieme.
+              </p>
+            </article>
+          </div>
+
+          <div class="note">
+            <span class="note-dot note-dot--lav" aria-hidden="true"></span>
+            <p class="muted">
+              In fase di visita possiamo presentare l’organizzazione del team e le attività per fascia d’età.
+            </p>
+          </div>
+        </div>
+
+        <div class="split-aside">
+          <div class="media-card media-card--tilt">
+            <img
+              src="maestre.jpg"
+              alt="Foto dello staff educativo (placeholder)"
+              width="720"
+              height="520"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="media-card__overlay">
+              <p class="media-card__title">Cura e professionalità</p>
+              <p class="media-card__text">Un’équipe attenta a benessere e sviluppo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATTIVITA' E SVILUPPO -->
+    <section class="section" id="attivita">
+      <div class="container">
+        <div class="section-head">
+          <h2>Attività e sviluppo</h2>
+          <p class="muted">
+            Attività concrete per allenare corpo, linguaggio, creatività e relazioni,
+            rispettando i tempi di ciascun bambino.
+          </p>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="card card--spark">
+            <h3>Psicomotricità</h3>
+            <p class="card-meta">Corpo • coordinazione • fiducia</p>
+            <p>
+              Percorsi motori, equilibrio, giochi guidati: aiutano il controllo del corpo e la consapevolezza nello spazio.
+            </p>
+          </article>
+
+          <article class="card card--spark">
+            <h3>Musica</h3>
+            <p class="card-meta">Ritmo • ascolto • espressione</p>
+            <p>
+              Giochi sonori, canzoni, strumenti semplici: stimolano attenzione, memoria e partecipazione.
+            </p>
+          </article>
+
+          <article class="card card--spark">
+            <h3>Lettura</h3>
+            <p class="card-meta">Linguaggio • immaginazione • calma</p>
+            <p>
+              Storie e albi illustrati per arricchire il lessico, sostenere la comprensione e creare momenti di quiete.
+            </p>
+          </article>
+
+          <article class="card card--spark">
+            <h3>Laboratori creativi</h3>
+            <p class="card-meta">Creatività • concentrazione • manualità</p>
+            <p>
+              Disegno, collage, colori e materiali: un modo concreto per esprimersi e imparare facendo.
+            </p>
+          </article>
+
+          <article class="card card--spark">
+            <h3>Manipolazione e gioco simbolico</h3>
+            <p class="card-meta">Immaginazione • emozioni • relazione</p>
+            <p>
+              Pasta modellabile, travestimenti, costruzioni: favoriscono autonomia, narrazione e socializzazione.
+            </p>
+          </article>
+
+          <article class="card card--spark">
+            <h3>Outdoor, feste e giornate a tema</h3>
+            <p class="card-meta">Natura • curiosità • comunità</p>
+            <p>
+              Quando possibile svolgiamo attività all’aperto, con eventi e temi stagionali per imparare in modo vivo e condiviso.
+            </p>
+          </article>
+        </div>
+
+        <div class="callout" aria-label="Obiettivi educativi">
+          <div class="callout__title">Obiettivi educativi che seguiamo ogni giorno</div>
+          <ul class="callout__list">
+            <li><strong>Sviluppo del linguaggio:</strong> ascolto, parole nuove, turni di conversazione.</li>
+            <li><strong>Autonomia:</strong> piccoli gesti quotidiani (riordino, routine, pasti).</li>
+            <li><strong>Socializzazione:</strong> regole semplici, empatia, collaborazione.</li>
+            <li><strong>Sicurezza e inclusione:</strong> ambienti ordinati, attenzioni personalizzate, rispetto dei ritmi.</li>
+            <li><strong>Comunicazione con le famiglie:</strong> aggiornamenti, confronto e continuità educativa.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section section--tint" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <h2>Gallery</h2>
+          <p class="muted">Alcuni momenti e spazi (immagini placeholder).</p>
+        </div>
+
+        <div class="gallery" aria-label="Galleria immagini">
+          <figure class="gallery-item gallery-item--a">
+            <img src="assets/gallery-1.jpg" alt="Angolo lettura (placeholder)" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="gallery-item gallery-item--b">
+            <img src="assets/gallery-2.jpg" alt="Laboratorio creativo (placeholder)" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="gallery-item gallery-item--c">
+            <img src="assets/gallery-3.jpg" alt="Gioco simbolico (placeholder)" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="gallery-item gallery-item--d">
+            <img src="assets/gallery-4.jpg" alt="Attività all’aperto (placeholder)" loading="lazy" decoding="async" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-label="Domande frequenti">
+      <div class="container">
+        <div class="section-head">
+          <h2>FAQ</h2>
+          <p class="muted">Risposte rapide (placeholder da aggiornare).</p>
+        </div>
+
+        <div class="accordion" data-js="accordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-1"
+                id="faq-trigger-1"
+                data-accordion="trigger"
+              >
+                <span>Domanda 1</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1" hidden>
+              <div class="accordion-panel__inner">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+                id="faq-trigger-2"
+                data-accordion="trigger"
+              >
+                <span>Domanda 2</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2" hidden>
+              <div class="accordion-panel__inner">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+                id="faq-trigger-3"
+                data-accordion="trigger"
+              >
+                <span>Domanda 3</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3" hidden>
+              <div class="accordion-panel__inner">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+                id="faq-trigger-4"
+                data-accordion="trigger"
+              >
+                <span>Domanda 4</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4" hidden>
+              <div class="accordion-panel__inner">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNER FINALE + CONTATTI -->
+    <section class="contact-banner" id="contattaci" aria-label="Contatti PamEly's Dream">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <div class="section-kicker">
+            <span class="chip chip--sun">Prenota una visita</span>
+            <span class="chip chip--mint">Ti rispondiamo presto</span>
+          </div>
+
+          <h2>Contattaci</h2>
+          <p class="muted">
+            Vuoi conoscere spazi, routine e attività? Prenota una visita: ti rispondiamo il prima possibile.
+          </p>
+
+          <div class="contact-list" role="list">
+            <div class="contact-item" role="listitem">
+              <div class="contact-label">Indirizzo</div>
+              <div class="contact-value">
+                Via Ariosto 8, Priolo Gargallo (SR)
+                <span class="contact-sub">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Via%20Ariosto%208%2C%20Priolo%20Gargallo%20SR"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Apri su Google Maps
+                  </a>
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-item" role="listitem">
+              <div class="contact-label">Telefono</div>
+              <div class="contact-value">
+                <a href="tel:+39XXXXXXXXXX">+39 XXX XXX XXXX</a>
+              </div>
+            </div>
+
+            <div class="contact-item" role="listitem">
+              <div class="contact-label">Email</div>
+              <div class="contact-value">
+                <a href="mailto:info@pamelysdream.it">info@pamelysdream.it</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="mini-badges" aria-label="Promemoria">
+            <span class="mini-badge">Mensa interna</span>
+            <span class="mini-badge">Educatrici qualificate</span>
+            <span class="mini-badge">Percorsi 6 mesi–5 anni</span>
+          </div>
+        </div>
+
+        <form class="form-card" aria-label="Modulo contatti (placeholder)">
+          <h3>Richiedi informazioni</h3>
+
+          <label class="field">
+            <span>Nome e cognome</span>
+            <input type="text" name="name" autocomplete="name" placeholder="Es. Maria Rossi" required />
+          </label>
+
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" placeholder="Es. maria@email.it" required />
+          </label>
+
+          <label class="field">
+            <span>Messaggio</span>
+            <textarea name="message" rows="4" placeholder="Scrivici cosa ti serve sapere..." required></textarea>
+          </label>
+
+          <button class="btn btn--primary" type="submit" aria-label="Invia richiesta (demo senza invio reale)">
+            Invia richiesta
+          </button>
+
+          <p class="form-note muted">
+            Questo modulo è solo grafico (nessun invio reale). Collega l’invio a un servizio email o backend quando disponibile.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="assets/logo-pamelysdream.svg"
+          width="160"
+          height="40"
+          alt="PamEly's Dream"
+          loading="lazy"
+          decoding="async"
+        />
+        <p class="muted">Via Ariosto 8, Priolo Gargallo (SR)</p>
+        <p class="muted">P. IVA: <span aria-label="Partita IVA placeholder">[placeholder]</span></p>
+      </div>
+
+      <div class="footer-social" aria-label="Social">
+        <a class="social-link" href="#" aria-label="Facebook (placeholder)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M14 8.5V7.2c0-.8.5-1.2 1.3-1.2H17V3h-2.2C12.5 3 11 4.4 11 6.8v1.7H9v3h2V21h3v-9.5h2.5l.5-3H14Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </a>
+
+        <a class="social-link" href="#" aria-label="Instagram (placeholder)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M7.5 3.5h9A4 4 0 0 1 20.5 7.5v9a4 4 0 0 1-4 4h-9a4 4 0 0 1-4-4v-9a4 4 0 0 1 4-4Z" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M17.3 6.9h.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </a>
+
+        <a class="social-link" href="#" aria-label="WhatsApp (placeholder)">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 11.7a8 8 0 0 1-11.9 7L4 20l1.4-3.9A8 8 0 1 1 20 11.7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9.2 9.4c.2-.5.4-.5.7-.5h.6c.2 0 .4 0 .5.4l.6 1.5c.1.3 0 .5-.2.7l-.4.4c.4.8 1.2 1.6 2 2l.4-.4c.2-.2.5-.3.7-.2l1.5.6c.3.1.4.3.4.5v.6c0 .3 0 .5-.5.7-.5.2-1.7.2-3.4-.6-1.7-.8-3.1-2.2-3.9-3.9-.8-1.7-.8-2.9-.6-3.4Z" fill="currentColor" opacity=".12"/>
+            <path d="M9.2 9.4c.2-.5.4-.5.7-.5h.6c.2 0 .4 0 .5.4l.6 1.5c.1.3 0 .5-.2.7l-.4.4c.4.8 1.2 1.6 2 2l.4-.4c.2-.2.5-.3.7-.2l1.5.6c.3.1.4.3.4.5v.6c0 .3 0 .5-.5.7-.5.2-1.7.2-3.4-.6-1.7-.8-3.1-2.2-3.9-3.9-.8-1.7-.8-2.9-.6-3.4Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="muted">
+        © <span data-js="year"></span> PamEly's Dream. Tutti i diritti riservati.
+      </p>
+      <a class="footer-link" href="#top">Torna su</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
